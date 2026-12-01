@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this repository, cite the project and give the commit SHA and run identifier."
+title: "AI as a Mathematical Discovery Engine"
+type: software
+authors:
+  - name: Research Garden contributors
+repository-code: https://github.com/MozyOk/ai-mathematical-discovery
+license: MIT

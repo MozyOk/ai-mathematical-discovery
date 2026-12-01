@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Research Garden comparative run",
+  "type": "object",
+  "required": ["task", "arm", "repeat", "model_ids", "prompt_paths", "wall_seconds", "input_tokens", "output_tokens", "paid_api_cost_usd", "interventions", "proposals"],
+  "properties": {
+    "task": {"type": "string"},
+    "arm": {"enum": ["random", "rules", "llm-static", "llm-iterative", "two-models"]},
+    "repeat": {"type": "integer", "minimum": 1},
+    "model_ids": {"type": "array", "items": {"type": "string"}},
+    "prompt_paths": {"type": "array", "items": {"type": "string"}},
+    "seed": {"type": ["integer", "null"]},
+    "wall_seconds": {"type": "number", "minimum": 0},
+    "input_tokens": {"type": ["integer", "null"], "minimum": 0},
+    "output_tokens": {"type": ["integer", "null"], "minimum": 0},
+    "paid_api_cost_usd": {"type": ["number", "null"], "minimum": 0},
+    "interventions": {"type": "array", "items": {"type": "string"}},
+    "proposals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["raw_statement", "canonical_id", "finite_status", "lean_statement", "lean_proof", "known_target", "novelty"],
+        "properties": {
+          "raw_statement": {"type": "string"},
+          "canonical_id": {"type": ["string", "null"]},
+          "finite_status": {"enum": ["unchecked", "refuted_discovery", "refuted_holdout", "survived"]},
+          "witness": {"type": ["object", "null"]},
+          "lean_statement": {"enum": ["unattempted", "failed", "elaborated", "semantically_aligned"]},
+          "lean_proof": {"enum": ["unattempted", "failed", "built", "audited"]},
+          "known_target": {"type": ["string", "null"]},
+          "novelty": {"enum": ["unchecked", "known", "candidate", "inconclusive", "expert_reviewed"]},
+          "evidence_paths": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}

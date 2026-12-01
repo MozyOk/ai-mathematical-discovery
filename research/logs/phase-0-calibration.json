@@ -1,0 +1,1936 @@
+{
+  "schema_version": 1,
+  "protocol": "phase-0-v1",
+  "method": "rule_enumeration",
+  "started_at_utc": "2026-12-01T14:22:49.788329+00:00",
+  "runtime": {
+    "python": "3.12.14",
+    "sympy": "1.14.0",
+    "os": "Linux",
+    "architecture": "x86_64",
+    "cpu_visible": 9,
+    "gpu_used": false
+  },
+  "provenance": {
+    "ai_model_in_run": null,
+    "prompt_in_run": null,
+    "attempts_per_experiment": 1,
+    "paid_api_cost_usd": 0,
+    "human_interventions_during_run": 0,
+    "stages_measured": [
+      "enumeration",
+      "finite_refutation"
+    ]
+  },
+  "experiments": {
+    "EXP-001": {
+      "discovery_cases": 3,
+      "holdout_cases": 198,
+      "candidates": [
+        {
+          "candidate": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            -1,
+            -1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            -1,
+            -1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            -1,
+            0,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            -1,
+            0,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            -1,
+            0,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            -1,
+            0,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            -1,
+            1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            -1,
+            1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            -1,
+            2,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            -1,
+            2,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            2,
+            3
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            -1,
+            2,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            -1,
+            2,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            0,
+            -1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            0,
+            -1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            0,
+            0,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            0,
+            0,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            0,
+            1,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            2,
+            3
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            0,
+            2,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            0,
+            2,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1,
+            -1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1,
+            -1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1,
+            0,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            2,
+            3
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1,
+            2,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            -1,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            -1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            2,
+            3
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            -1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            -1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            0,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            1,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            2,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            2,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            -1,
+            -1,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            -1,
+            -1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            -1,
+            -1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            -1,
+            -1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            -1,
+            0,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            -1,
+            0,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            -1,
+            0,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            -1,
+            0,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            -1,
+            1,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            -1,
+            1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            -1,
+            1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            -1,
+            1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            -1,
+            2,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            -1,
+            2,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            -1,
+            2,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            -1,
+            2,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            0,
+            -1,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            0,
+            -1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            0,
+            -1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            0,
+            -1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            0,
+            0,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            0,
+            0,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            0,
+            1,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            0,
+            1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            0,
+            1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            0,
+            2,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            1,
+            -1,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            1,
+            -1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            1,
+            -1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            1,
+            -1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            1,
+            0,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            1,
+            0,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            1,
+            1,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "status": "survived_finite_check"
+        },
+        {
+          "candidate": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            1,
+            1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            1,
+            2,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            1,
+            2,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            1,
+            2,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            2,
+            -1,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            2,
+            -1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            2,
+            -1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            2,
+            -1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            2,
+            0,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            2,
+            0,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            2,
+            1,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            2,
+            1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            2,
+            1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            2,
+            2,
+            -1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0
+          ]
+        }
+      ],
+      "generated": 128,
+      "case_fields": [
+        "n",
+        "sum_0_through_n"
+      ],
+      "wall_seconds": 0.05807880700012902,
+      "summary": {
+        "unique": 120,
+        "refuted": 119,
+        "survived": 1,
+        "known_target_survived": true
+      }
+    },
+    "EXP-002": {
+      "discovery_cases": 2,
+      "holdout_cases": 11,
+      "candidates": [
+        {
+          "candidate": [
+            1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            2
+          ]
+        },
+        {
+          "candidate": [
+            2,
+            0
+          ],
+          "status": "survived_finite_check"
+        },
+        {
+          "candidate": [
+            2,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            3,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            2
+          ]
+        },
+        {
+          "candidate": [
+            3,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            4,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            1,
+            2
+          ]
+        },
+        {
+          "candidate": [
+            4,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            1
+          ]
+        }
+      ],
+      "generated": 8,
+      "case_fields": [
+        "n",
+        "subset_count"
+      ],
+      "subsets_enumerated": 8191,
+      "wall_seconds": 0.0004363490006653592,
+      "summary": {
+        "unique": 7,
+        "refuted": 6,
+        "survived": 1,
+        "known_target_survived": true
+      }
+    },
+    "EXP-003": {
+      "discovery_cases": 81,
+      "holdout_cases": 6480,
+      "candidates": [
+        {
+          "candidate": [
+            -1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "candidate": [
+            -1,
+            1
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        },
+        {
+          "candidate": [
+            -1,
+            2
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            0,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            0,
+            1
+          ],
+          "status": "survived_finite_check"
+        },
+        {
+          "candidate": [
+            0,
+            2
+          ],
+          "status": "survived_finite_check"
+        },
+        {
+          "candidate": [
+            1,
+            0
+          ],
+          "status": "refuted",
+          "split": "discovery",
+          "counterexample": [
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        },
+        {
+          "candidate": [
+            1,
+            1
+          ],
+          "status": "survived_finite_check"
+        },
+        {
+          "candidate": [
+            1,
+            2
+          ],
+          "status": "survived_finite_check"
+        }
+      ],
+      "generated": 9,
+      "case_fields": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "wall_seconds": 0.013716674002353102,
+      "summary": {
+        "unique": 9,
+        "refuted": 5,
+        "survived": 4,
+        "known_target_survived": true
+      }
+    }
+  }
+}
