@@ -1,0 +1,28 @@
+{
+  "protocol": "phase-0-v1",
+  "method": "rule_enumeration",
+  "success": "Each known calibration target survives every declared case and each experiment yields at least one concrete counterexample. Verification of the corresponding universal statements is assessed separately.",
+  "experiments": {
+    "EXP-001": {
+      "domain": "n = 0,...,200 inclusive",
+      "known_target": [2, 1, 1, 0],
+      "grammar": "a*S(n) = b*n^2 + c*n + d, with a in {1,2}, b,c,d in {-1,0,1,2}, and S(n) the sum of 0 through n",
+      "discovery": "n = 0,1,2",
+      "holdout": "n = 3,...,200"
+    },
+    "EXP-002": {
+      "domain": "all subsets of {1,...,n}, n = 0,...,12 inclusive",
+      "known_target": [2, 0],
+      "grammar": "cardinality weighted by t^|S| equals b^(n+d), with t=1, b in {1,2,3,4}, d in {0,1}",
+      "discovery": "n = 0,1",
+      "holdout": "n = 2,...,12"
+    },
+    "EXP-003": {
+      "domain": "ordered pairs of 2D integer vectors, each coordinate in [-4,4]",
+      "known_target": [0, 1],
+      "grammar": "2*|det(u,v)| <= a + b*(normSq(u)+normSq(v)), with a in {-1,0,1}, b in {0,1,2}; coefficients apply to the displayed inequality in Python",
+      "discovery": "coordinate bounds [-1,1]",
+      "holdout": "declared box minus discovery box"
+    }
+  }
+}
